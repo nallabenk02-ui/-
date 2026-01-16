@@ -1,0 +1,8 @@
+{
+  "name": "Copy of رفيقي - Rafiqi",
+  "description": "تطبيق رفيقي لتنظيم المهام، الأهداف، والعادات اليومية بروح هادئة ومنظمة.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
